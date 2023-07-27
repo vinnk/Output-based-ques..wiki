@@ -466,8 +466,44 @@ public class SearchInRotatedSortedArray {
         return -1;
 }
 
-17. 
+17. static int func(int arr[]){
+        int fix = 5;
+        PriorityQueue<Integer> minHeap =new PriorityQueue<>();
+        for(int i : arr){
+            minHeap.offer(i);
+        }
+        int ans =5;
+        while(minHeap.size()!=1){
+            int l1 = minHeap.poll();
+            int l2 = minHeap.poll();
+            int sum = l1+ l2;
+            ans += sum + fix;
+            minHeap.offer(sum);
+        }
+        return ans;
+    }
 
+18. Complete the code for heapify the elements
+private void heapify(int[] arr, int n, int i) {
+        int parent = i; 
+        int leftChildIdx = 2 * i + 1;
+        int rightChildIdx = 2 * i + 2;
+        if (leftChildIdx < n && arr[leftChildIdx] > arr[parent]) {
+            parent = leftChildIdx;
+        }
+
+      [//MISSING](https://missing/) CODE GOES HERE
+
+        if (largest != i) {
+            int temp = arr[i];
+            arr[i] = arr[par];
+            arr[parent] = temp;
+            heapify(arr, n, par);
+        }
+    }
+//if (rightChildIdx < n && arr[rightChildIdx] > arr[parent]) parent = rightChildIdx;
+
+19. 
 
 
 
