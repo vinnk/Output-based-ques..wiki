@@ -439,7 +439,34 @@ public class LinkedListMissingCodeQuestion1 {
 }
 //[l1.next](http://l1.next/) = mergeTwoLists([l1.next](http://l1.next/), l2); return l1;
 
-15. 
+15. static int func(int []arr){
+        PriorityQueue<Integer> maxHeap = new PriorityQueue<>((a,b) -> b-a);
+        for(int i: arr){
+            maxHeap.offer(i);
+        }
+
+        while(maxHeap.size()!=1){
+            int x1 = maxHeap.poll();
+            int x2 = maxHeap.poll();
+            int difference = x1 - x2;
+            maxHeap.add(difference);
+        }
+        return maxHeap.poll();
+    }
+
+16. Complete the function code to find the index of target element if present in the array
+(Indexing starts from 0)
+
+public class SearchInRotatedSortedArray {
+    static int search(int[] array, int target) {
+        for(int i=0;i<array.length;i++){
+            [//MISSING](https://missing/) CODE GOES HERE
+            }
+        }
+        return -1;
+}
+
+17. 
 
 
 
